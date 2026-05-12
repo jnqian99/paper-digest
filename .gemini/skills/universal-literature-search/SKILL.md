@@ -25,7 +25,7 @@ Evaluate results based on:
 - **Relevance:** Match core themes to the user's query.
 
 ### 4. Structure the Output
-Provide results in the following format for each paper:
+Provide results in the following format for each paper. You MUST save this search report as a `.md` file to the `./outputs` folder with an appropriate file name (e.g., `./outputs/llm-reasoning-literature-search.md`):
 - **Title:** [Paper Title]
 - **Source:** [Journal/Conference/Repository]
 - **Date:** [Publication Date]
